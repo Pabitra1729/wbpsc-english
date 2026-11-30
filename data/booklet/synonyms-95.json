@@ -3,14 +3,14 @@
     "num": 1,
     "term": "Abandon",
     "meaning": "Synonym: Forsake",
-    "bengali": "ত্যাগ করা",
+    "bengali": "পরিত্যাগ করা / বর্জন করা",
     "category": "Synonym"
   },
   {
     "num": 2,
     "term": "Abate",
     "meaning": "Synonym: Subside",
-    "bengali": "হ্রাস পাওয়া / কমা",
+    "bengali": "হ্রাস পাওয়া / কমা / উপশম হওয়া",
     "category": "Synonym"
   },
   {
@@ -24,644 +24,644 @@
     "num": 4,
     "term": "Acumen",
     "meaning": "Synonym: Keenness",
-    "bengali": "অর্জন করা",
+    "bengali": "তীক্ষ্ণ বুদ্ধি / বিচক্ষণতা",
     "category": "Synonym"
   },
   {
     "num": 5,
     "term": "Adept",
     "meaning": "Synonym: Skilful",
-    "bengali": "প্রতিকূলতা / দুর্দশা",
+    "bengali": "দক্ষ / নিপুণ",
     "category": "Synonym"
   },
   {
     "num": 6,
     "term": "Adversity",
     "meaning": "Synonym: Hardship",
-    "bengali": "বিত্তবান / ধনী",
+    "bengali": "প্রতিকূলতা / দুর্দশা / দুরবস্থা",
     "category": "Synonym"
   },
   {
     "num": 7,
     "term": "Allay",
     "meaning": "Synonym: Soothe",
-    "bengali": "চটপটে / ক্ষিপ্র",
+    "bengali": "উপশম করা / শান্ত করা / লাঘব করা",
     "category": "Synonym"
   },
   {
     "num": 8,
     "term": "Ameliorate",
     "meaning": "Synonym: Improve",
-    "bengali": "উপশম বা লাঘব করা",
+    "bengali": "অবস্থার উন্নতি করা / শুধরানো",
     "category": "Synonym"
   },
   {
     "num": 9,
     "term": "Amiable",
     "meaning": "Synonym: Friendly",
-    "bengali": "অস্পষ্ট / দ্ব্যর্থবোধক",
+    "bengali": "অমায়িক / বন্ধুভাবাপন্ন / সদয়",
     "category": "Synonym"
   },
   {
     "num": 10,
     "term": "Anguish",
     "meaning": "Synonym: Agony",
-    "bengali": "অমায়িক / বন্ধুভাবাপন্ন",
+    "bengali": "তীব্র যন্ত্রণা / মর্মপীড়া",
     "category": "Synonym"
   },
   {
     "num": 11,
     "term": "Apathy",
     "meaning": "Synonym: Indifference",
-    "bengali": "ধ্বংস করা",
+    "bengali": "অনীহা / উদাসীনতা",
     "category": "Synonym"
   },
   {
     "num": 12,
     "term": "Arduous",
     "meaning": "Synonym: Difficult",
-    "bengali": "বেনামী / নামহীন",
+    "bengali": "শ্রমসাধ্য / কঠিন / দুরূহ",
     "category": "Synonym"
   },
   {
     "num": 13,
     "term": "Audacious",
     "meaning": "Synonym: Bold",
-    "bengali": "পূর্বাভাস পাওয়া",
+    "bengali": "দুঃসাহসী / বেপরোয়া",
     "category": "Synonym"
   },
   {
     "num": 14,
     "term": "Austere",
     "meaning": "Synonym: Stern",
-    "bengali": "স্পষ্ট / প্রতীয়মান",
+    "bengali": "কঠোর / সংযমী / অনাড়ম্বর",
     "category": "Synonym"
   },
   {
     "num": 15,
     "term": "Baffle",
     "meaning": "Synonym: Puzzle",
-    "bengali": "উৎসাহী / উদ্দীপ্ত",
+    "bengali": "বিভ্রান্ত করা / কিংকর্তব্যবিমূঢ় করা",
     "category": "Synonym"
   },
   {
     "num": 16,
     "term": "Benevolent",
     "meaning": "Synonym: Kind",
-    "bengali": "উদ্ধত / অহংকারী",
+    "bengali": "দয়ালু / পরোপকারী / হিতৈষী",
     "category": "Synonym"
   },
   {
     "num": 17,
     "term": "Blunder",
     "meaning": "Synonym: Mistake",
-    "bengali": "বিস্মিত করা",
+    "bengali": "মারাত্মক ভুল / প্রমাদ",
     "category": "Synonym"
   },
   {
     "num": 18,
     "term": "Brisk",
     "meaning": "Synonym: Quick",
-    "bengali": "খাঁটি / আসল",
+    "bengali": "চটপটে / তৎপর / ক্ষিপ্র",
     "category": "Synonym"
   },
   {
     "num": 19,
     "term": "Callous",
     "meaning": "Synonym: Heartless",
-    "bengali": "দয়ালু / হিতৈষী",
+    "bengali": "হৃদয়হীন / নির্মম / অনুভূতিহীন",
     "category": "Synonym"
   },
   {
     "num": 20,
     "term": "Candid",
     "meaning": "Synonym: Frank",
-    "bengali": "মারাত্মক ভুল",
+    "bengali": "অকপট / স্পষ্টভাষী / সরল",
     "category": "Synonym"
   },
   {
     "num": 21,
     "term": "Cease",
     "meaning": "Synonym: Stop",
-    "bengali": "সংক্ষিপ্ত",
+    "bengali": "থামা / বন্ধ হওয়া / অবসান ঘটা",
     "category": "Synonym"
   },
   {
     "num": 22,
     "term": "Coerce",
     "meaning": "Synonym: Force",
-    "bengali": "ভঙ্গুর",
+    "bengali": "জোর করা / বাধ্য করা / চাপ সৃষ্টি করা",
     "category": "Synonym"
   },
   {
     "num": 23,
     "term": "Conceal",
     "meaning": "Synonym: Hide",
-    "bengali": "বিপর্যয় / দুর্যোগ",
+    "bengali": "গোপন করা / লুকিয়ে রাখা",
     "category": "Synonym"
   },
   {
     "num": 24,
     "term": "Concur",
     "meaning": "Synonym: Agree",
-    "bengali": "অকপট / স্পষ্টভাষী",
+    "bengali": "একমত হওয়া / সম্মতি জানানো",
     "category": "Synonym"
   },
   {
     "num": 25,
     "term": "Condone",
     "meaning": "Synonym: Forgive",
-    "bengali": "সতর্ক / সাবধানী",
+    "bengali": "ক্ষমা করা / উপেক্ষা করা",
     "category": "Synonym"
   },
   {
     "num": 26,
     "term": "Contempt",
     "meaning": "Synonym: Scorn",
-    "bengali": "বিরতি / অবসান",
+    "bengali": "ঘৃণা / অবজ্ঞা / তাচ্ছিল্য",
     "category": "Synonym"
   },
   {
     "num": 27,
     "term": "Copious",
     "meaning": "Synonym: Plentiful",
-    "bengali": "খসখসে / স্থূল",
+    "bengali": "প্রচুর / বিপুল / পর্যাপ্ত",
     "category": "Synonym"
   },
   {
     "num": 28,
     "term": "Cunning",
     "meaning": "Synonym: Crafty",
-    "bengali": "শুরু করা",
+    "bengali": "ধূর্ত / চালাক / কূটকৌশলী",
     "category": "Synonym"
   },
   {
     "num": 29,
     "term": "Deter",
     "meaning": "Synonym: Discourage",
-    "bengali": "যোগ্য / দক্ষ",
+    "bengali": "নিরুৎসাহিত করা / নিবৃত্ত করা",
     "category": "Synonym"
   },
   {
     "num": 30,
     "term": "Devout",
     "meaning": "Synonym: Pious",
-    "bengali": "গোপন করা",
+    "bengali": "ধর্মপ্রাণ / ভক্তিমতী / নিষ্ঠাবান",
     "category": "Synonym"
   },
   {
     "num": 31,
     "term": "Dilemma",
     "meaning": "Synonym: Predicament",
-    "bengali": "নিন্দা করা",
+    "bengali": "উভয় সংকট / দোটানা",
     "category": "Synonym"
   },
   {
     "num": 32,
     "term": "Diligent",
     "meaning": "Synonym: Industrious",
-    "bengali": "সীমাবদ্ধ রাখা",
+    "bengali": "পরিশ্রমী / অধ্যবসায়ী",
     "category": "Synonym"
   },
   {
     "num": 33,
     "term": "Dubious",
     "meaning": "Synonym: Doubtful",
-    "bengali": "ষড়যন্ত্র করা",
+    "bengali": "সন্দেহজনক / অনিশ্চিত",
     "category": "Synonym"
   },
   {
     "num": 34,
     "term": "Elated",
     "meaning": "Synonym: Overjoyed",
-    "bengali": "সাহসী",
+    "bengali": "অত্যন্ত আনন্দিত / উৎফুল্ল",
     "category": "Synonym"
   },
   {
     "num": 35,
     "term": "Eloquent",
     "meaning": "Synonym: Fluent",
-    "bengali": "ছাঁটাই বা সংক্ষিপ্ত করা",
+    "bengali": "বাগ্মী / প্রাঞ্জল ও স্পষ্টভাষী",
     "category": "Synonym"
   },
   {
     "num": 36,
     "term": "Elude",
     "meaning": "Synonym: Evade",
-    "bengali": "প্রতারণা",
+    "bengali": "কৌশলে এড়িয়ে চলা / ফাঁকি দেওয়া",
     "category": "Synonym"
   },
   {
     "num": 37,
     "term": "Emancipate",
     "meaning": "Synonym: Liberate",
-    "bengali": "ঘাটতিযুক্ত",
+    "bengali": "মুক্ত করা / স্বাধীন করা",
     "category": "Synonym"
   },
   {
     "num": 38,
     "term": "Eminent",
     "meaning": "Synonym: Distinguished",
-    "bengali": "ইচ্ছাকৃত",
+    "bengali": "প্রখ্যাত / বিশিষ্ট / খ্যাতনামা",
     "category": "Synonym"
   },
   {
     "num": 39,
     "term": "Endeavour",
     "meaning": "Synonym: Attempt",
-    "bengali": "কোমল / নাজুক",
+    "bengali": "প্রচেষ্টা চালানো / উদ্যোগ নেওয়া",
     "category": "Synonym"
   },
   {
     "num": 40,
     "term": "Fabricate",
     "meaning": "Synonym: Invent",
-    "bengali": "ভেঙে ফেলা / ধ্বংস করা",
+    "bengali": "বানিয়ে তোলা / উদ্ভাবন বা জাল করা",
     "category": "Synonym"
   },
   {
     "num": 41,
     "term": "Feeble",
     "meaning": "Synonym: Weak",
-    "bengali": "ঘন / নিবিড়",
+    "bengali": "দুর্বল / ক্ষীণ / শক্তিহীন",
     "category": "Synonym"
   },
   {
     "num": 42,
     "term": "Fervent",
     "meaning": "Synonym: Passionate",
-    "bengali": "ঘৃণা করা",
+    "bengali": "আন্তরিক / গভীর আবেগপূর্ণ / উৎসাহী",
     "category": "Synonym"
   },
   {
     "num": 43,
     "term": "Frugal",
     "meaning": "Synonym: Thrifty",
-    "bengali": "পরিশ্রমী",
+    "bengali": "মিতব্যয়ী / হিসাবি",
     "category": "Synonym"
   },
   {
     "num": 44,
     "term": "Futile",
     "meaning": "Synonym: Useless",
-    "bengali": "কমানো / হ্রাস পাওয়া",
+    "bengali": "নিরর্থক / ব্যর্থ / পণ্ড",
     "category": "Synonym"
   },
   {
     "num": 45,
     "term": "Garrulous",
     "meaning": "Synonym: Talkative",
-    "bengali": "প্রকাশ বা ফাঁস করা",
+    "bengali": "বাচাল / অতিরিক্ত কথা বলে এমন",
     "category": "Synonym"
   },
   {
     "num": 46,
     "term": "Gaudy",
     "meaning": "Synonym: Showy",
-    "bengali": "তাচ্ছিল্য / অবজ্ঞা",
+    "bengali": "চটকদার / জবরজং / অতিশয় জমকালো",
     "category": "Synonym"
   },
   {
     "num": 47,
     "term": "Gratify",
     "meaning": "Synonym: Satisfy",
-    "bengali": "সন্দেহজনক",
+    "bengali": "সন্তুষ্ট করা / পরিতৃপ্ত করা",
     "category": "Synonym"
   },
   {
     "num": 48,
     "term": "Hamper",
     "meaning": "Synonym: Hinder",
-    "bengali": "তন্দ্রাচ্ছন্ন",
+    "bengali": "বাধা সৃষ্টি করা / ব্যাহত করা",
     "category": "Synonym"
   },
   {
     "num": 49,
     "term": "Haughty",
     "meaning": "Synonym: Arrogant",
-    "bengali": "ব্যগ্র / আগ্রহী",
+    "bengali": "উদ্ধত / অহংকারী / গর্বিত",
     "category": "Synonym"
   },
   {
     "num": 50,
     "term": "Hostile",
     "meaning": "Synonym: Antagonistic",
-    "bengali": "খামখেয়ালী / অদ্ভুত",
+    "bengali": "শত্রুতাপূর্ণ / প্রতিকূল / বৈরী",
     "category": "Synonym"
   },
   {
     "num": 51,
     "term": "Humble",
     "meaning": "Synonym: Modest",
-    "bengali": "বিস্তারিত / বিশদ",
+    "bengali": "বিনয়ী / নম্র / নিরহংকার",
     "category": "Synonym"
   },
   {
     "num": 52,
     "term": "Illustrious",
     "meaning": "Synonym: Famous",
-    "bengali": "বাগ্মী / স্পষ্টভাষী",
+    "bengali": "প্রখ্যাত / মহিমান্বিত / যশস্বী",
     "category": "Synonym"
   },
   {
     "num": 53,
     "term": "Immense",
     "meaning": "Synonym: Huge",
-    "bengali": "প্রখ্যাত / বিশিষ্ট",
+    "bengali": "বিশাল / প্রকাণ্ড / অপরিসীম",
     "category": "Synonym"
   },
   {
     "num": 54,
     "term": "Impetuous",
     "meaning": "Synonym: Hasty",
-    "bengali": "প্রচেষ্টা চালানো",
+    "bengali": "হঠকারী / অবিবেচক / আবেগপ্রবণ",
     "category": "Synonym"
   },
   {
     "num": 55,
     "term": "Inept",
     "meaning": "Synonym: Clumsy",
-    "bengali": "বিশাল / প্রকাণ্ড",
+    "bengali": "অদক্ষ / অনুপযুক্ত / আনাড়ি",
     "category": "Synonym"
   },
   {
     "num": 56,
     "term": "Innocuous",
     "meaning": "Synonym: Harmless",
-    "bengali": "প্রলুব্ধ করা",
+    "bengali": "নির্দোষ / অহিংস / ক্ষতিকর নয় এমন",
     "category": "Synonym"
   },
   {
     "num": 57,
     "term": "Jeopardy",
     "meaning": "Synonym: Danger",
-    "bengali": "ন্যায্য / সমদর্শী",
+    "bengali": "বিপদ / ঝুঁকি / সংকট",
     "category": "Synonym"
   },
   {
     "num": 58,
     "term": "Jovial",
     "meaning": "Synonym: Cheerful",
-    "bengali": "নির্মূল করা",
+    "bengali": "প্রফুল্ল / আমুদে / হাসিখুশি",
     "category": "Synonym"
   },
   {
     "num": 59,
     "term": "Keen",
     "meaning": "Synonym: Eager",
-    "bengali": "চিরন্তন / অনন্ত",
+    "bengali": "ব্যগ্র / আগ্রহী / তীক্ষ্ণ",
     "category": "Synonym"
   },
   {
     "num": 60,
     "term": "Lament",
     "meaning": "Synonym: Mourn",
-    "bengali": "অনবদ্য / চমৎকার",
+    "bengali": "শোক প্রকাশ করা / বিলাপ করা",
     "category": "Synonym"
   },
   {
     "num": 61,
     "term": "Lavish",
     "meaning": "Synonym: Extravagant",
-    "bengali": "বানিয়ে তোলা / জাল করা",
+    "bengali": "অমিতব্যয়ী / অপব্যয়ী / বিলাসবহুল",
     "category": "Synonym"
   },
   {
     "num": 62,
     "term": "Lethargic",
     "meaning": "Synonym: Sluggish",
-    "bengali": "দুর্বল",
+    "bengali": "অলস / নিস্তেজ / অসাড়",
     "category": "Synonym"
   },
   {
     "num": 63,
     "term": "Lucid",
     "meaning": "Synonym: Clear",
-    "bengali": "বাস্তবায়নযোগ্য",
+    "bengali": "স্পষ্ট / প্রাঞ্জল / সহজবোধ্য",
     "category": "Synonym"
   },
   {
     "num": 64,
     "term": "Meagre",
     "meaning": "Synonym: Scanty",
-    "bengali": "ত্রুটিহীন",
+    "bengali": "অপ্রতুল / স্বল্প / নামমাত্র",
     "category": "Synonym"
   },
   {
     "num": 65,
     "term": "Meticulous",
     "meaning": "Synonym: Painstaking",
-    "bengali": "ভবিষ্যদ্বাণী করা",
+    "bengali": "অতি সতর্ক / খুঁটিনাটি বিষয়ে নিখুঁত",
     "category": "Synonym"
   },
   {
     "num": 66,
     "term": "Mundane",
     "meaning": "Synonym: Ordinary",
-    "bengali": "ভয়ঙ্কর / দুর্ভেদ্য",
+    "bengali": "পার্থিব / সাধারণ / গতানুগতিক",
     "category": "Synonym"
   },
   {
     "num": 67,
     "term": "Nefarious",
     "meaning": "Synonym: Wicked",
-    "bengali": "মিতব্যয়ী",
+    "bengali": "কুখ্যাত / জঘন্য / পাপাচারী",
     "category": "Synonym"
   },
   {
     "num": 68,
     "term": "Notorious",
     "meaning": "Synonym: Infamous",
-    "bengali": "ক্ষিপ্ত / ক্রুদ্ধ",
+    "bengali": "কুখ্যাত / অপযশপ্রাপ্ত",
     "category": "Synonym"
   },
   {
     "num": 69,
     "term": "Novel",
     "meaning": "Synonym: New",
-    "bengali": "ব্যর্থ / পণ্ড",
+    "bengali": "নতুন / অভিনব / অভূতপূর্ব",
     "category": "Synonym"
   },
   {
     "num": 70,
     "term": "Oblivious",
     "meaning": "Synonym: Unaware",
-    "bengali": "উদার / দানশীল",
+    "bengali": "অসচেতন / বিস্মৃত / অন্যমনস্ক",
     "category": "Synonym"
   },
   {
     "num": 71,
     "term": "Obstinate",
     "meaning": "Synonym: Stubborn",
-    "bengali": "বিষাদ / অন্ধকার",
+    "bengali": "একরোখা / জেদি / অনমনীয়",
     "category": "Synonym"
   },
   {
     "num": 72,
     "term": "Opulent",
     "meaning": "Synonym: Wealthy",
-    "bengali": "বিপজ্জনক",
+    "bengali": "বিত্তবান / সমৃদ্ধ / ঐশ্বর্যশালী",
     "category": "Synonym"
   },
   {
     "num": 73,
     "term": "Pacify",
     "meaning": "Synonym: Appease",
-    "bengali": "হাস্যকর / প্রফুল্ল",
+    "bengali": "শান্ত করা / উপশম করা",
     "category": "Synonym"
   },
   {
     "num": 74,
     "term": "Perilous",
     "meaning": "Synonym: Hazardous",
-    "bengali": "শত্রুভাবাপন্ন",
+    "bengali": "বিপজ্জনক / ঝুঁকিপূর্ণ / সংকটাপন্ন",
     "category": "Synonym"
   },
   {
     "num": 75,
     "term": "Placid",
     "meaning": "Synonym: Calm",
-    "bengali": "বিনয়ী / নম্র",
+    "bengali": "শান্ত / স্থির / অবিচল",
     "category": "Synonym"
   },
   {
     "num": 76,
     "term": "Pragmatic",
     "meaning": "Synonym: Practical",
-    "bengali": "মায়া / বিভ্রান্তি",
+    "bengali": "বাস্তববাদী / প্রয়োগমূলক",
     "category": "Synonym"
   },
   {
     "num": 77,
     "term": "Prudent",
     "meaning": "Synonym: Wise",
-    "bengali": "অসীম / বিশাল",
+    "bengali": "বিচক্ষণ / দূরদর্শী / সুবিবেচক",
     "category": "Synonym"
   },
   {
     "num": 78,
     "term": "Quell",
     "meaning": "Synonym: Suppress",
-    "bengali": "ক্ষতিসাধন করা",
+    "bengali": "দমন করা / শান্ত করা / স্তব্ধ করা",
     "category": "Synonym"
   },
   {
     "num": 79,
     "term": "Rebuke",
     "meaning": "Synonym: Reprimand",
-    "bengali": "নিঃস্ব / হতদরিদ্র",
+    "bengali": "তিরস্কার করা / ভর্ৎসনা করা",
     "category": "Synonym"
   },
   {
     "num": 80,
     "term": "Reluctant",
     "meaning": "Synonym: Unwilling",
-    "bengali": "অনিচ্ছাকৃত ভুল",
+    "bengali": "অনিচ্ছুক / নারাজ",
     "category": "Synonym"
   },
   {
     "num": 81,
     "term": "Ruthless",
     "meaning": "Synonym: Merciless",
-    "bengali": "অযোগ্য / অক্ষম",
+    "bengali": "নিষ্ঠুর / নির্দয় / নির্মম",
     "category": "Synonym"
   },
   {
     "num": 82,
     "term": "Sagacious",
     "meaning": "Synonym: Shrewd",
-    "bengali": "অলস / কুঁড়ে",
+    "bengali": "জ্ঞানী / তীক্ষ্ণবুদ্ধি সম্পন্ন / বিচক্ষণ",
     "category": "Synonym"
   },
   {
     "num": 83,
     "term": "Scrutinize",
     "meaning": "Synonym: Examine",
-    "bengali": "কুখ্যাত",
+    "bengali": "খুঁটিয়ে পরীক্ষা করা / পর্যবেক্ষণ করা",
     "category": "Synonym"
   },
   {
     "num": 84,
     "term": "Serene",
     "meaning": "Synonym: Peaceful",
-    "bengali": "জটিল",
+    "bengali": "নির্মল / শান্ত / প্রশান্ত",
     "category": "Synonym"
   },
   {
     "num": 85,
     "term": "Stagnant",
     "meaning": "Synonym: Motionless",
-    "bengali": "অপরাজয়",
+    "bengali": "স্থবির / নিশ্চল / আবদ্ধ",
     "category": "Synonym"
   },
   {
     "num": 86,
     "term": "Tedious",
     "meaning": "Synonym: Boring",
-    "bengali": "কিশোর / তরুণ",
+    "bengali": "একঘেয়ে / ক্লান্তিকর / বিরক্তিকর",
     "category": "Synonym"
   },
   {
     "num": 87,
     "term": "Tenacious",
     "meaning": "Synonym: Persistent",
-    "bengali": "আত্মীয়তা / সম্পর্ক",
+    "bengali": "নাছোড়বান্দা / দৃঢ়প্রতিজ্ঞ / অধ্যবসায়ী",
     "category": "Synonym"
   },
   {
     "num": 88,
     "term": "Trivial",
     "meaning": "Synonym: Petty",
-    "bengali": "শোক প্রকাশ করা",
+    "bengali": "তুচ্ছ / নগণ্য / গুরুত্বহীন",
     "category": "Synonym"
   },
   {
     "num": 89,
     "term": "Ubiquitous",
     "meaning": "Synonym: Omnipresent",
-    "bengali": "মারাত্মক / প্রাণঘাতী",
+    "bengali": "সর্বব্যাপী / সর্বত্র বিরাজমান",
     "category": "Synonym"
   },
   {
     "num": 90,
     "term": "Vacant",
     "meaning": "Synonym: Empty",
-    "bengali": "সুস্পষ্ট / প্রাঞ্জল",
+    "bengali": "শূন্য / খালি / ফাঁকা",
     "category": "Synonym"
   },
   {
     "num": 91,
     "term": "Vanish",
     "meaning": "Synonym: Disappear",
-    "bengali": "মহিমান্বিত / জাঁকজমকপূর্ণ",
+    "bengali": "অদৃশ্য হওয়া / বিলীন হওয়া",
     "category": "Synonym"
   },
   {
     "num": 92,
     "term": "Verbose",
     "meaning": "Synonym: Wordy",
-    "bengali": "অতি সতর্ক / নিখুঁত",
+    "bengali": "শব্দবহুল / বাচাল / অতিরিক্ত শব্দযুক্ত",
     "category": "Synonym"
   },
   {
     "num": 93,
     "term": "Vigilant",
     "meaning": "Synonym: Watchful",
-    "bengali": "কুখ্যাত",
+    "bengali": "সতর্ক / সজাগ / প্রহরাশীল",
     "category": "Synonym"
   },
   {
     "num": 94,
     "term": "Wary",
     "meaning": "Synonym: Cautious",
-    "bengali": "সতর্ক / সজাগ",
+    "bengali": "সাবধানী / সচকিত / সতর্ক",
     "category": "Synonym"
   },
   {
     "num": 95,
     "term": "Wrath",
     "meaning": "Synonym: Anger",
-    "bengali": "তীব্র ক্রোধ",
+    "bengali": "তীব্র ক্রোধ / রুদ্ররোষ",
     "category": "Synonym"
   }
 ]
